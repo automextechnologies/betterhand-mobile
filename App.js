@@ -6,6 +6,7 @@ import LoginScreen from './src/screens/LoginScreen';
 import RegisterScreen from './src/screens/RegisterScreen';
 import DonorDashboardScreen from './src/screens/DonorDashboardScreen';
 import HospitalDashboardScreen from './src/screens/HospitalDashboardScreen';
+import WardMemberDashboardScreen from './src/screens/WardMemberDashboardScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -18,6 +19,7 @@ export default function App() {
         <Stack.Screen name="Register" component={RegisterScreen} />
         <Stack.Screen name="DonorDashboard" component={DonorDashboardScreen} />
         <Stack.Screen name="HospitalDashboard" component={HospitalDashboardScreen} />
+        <Stack.Screen name="WardMemberDashboard" component={WardMemberDashboardScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );
